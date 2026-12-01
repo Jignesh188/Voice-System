@@ -1,0 +1,122 @@
+# ==============================================================================
+# Environment Variables & Secrets (never commit real API keys or DB URIs)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.local.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env*.local
+
+# ==============================================================================
+# Python / FastAPI / Virtual Environments
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Testing, Linting & Type Checking
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# ==============================================================================
+# Node.js / Next.js / TypeScript
+# ==============================================================================
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.turbo/
+frontend/.vercel/
+frontend/next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ==============================================================================
+# AI / ML Models, HuggingFace Caches & Temporary Audio
+# ==============================================================================
+.cache/
+huggingface/
+models/
+weights/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.ckpt
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.pcm
+
+# ==============================================================================
+# Databases & Local Container Data
+# ==============================================================================
+data/
+db_data/
+dump/
+mongo-data/
+*.sqlite
+*.sqlite3
+*.db
+
+# ==============================================================================
+# Logs, Temp Files, IDEs & OS Artifacts
+# ==============================================================================
+logs/
+*.log
+tmp/
+temp/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

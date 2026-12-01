@@ -1,0 +1,24 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+groq>=0.11.0
+langchain-core>=0.3.0
+langchain-groq>=0.2.0
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+email-validator>=2.2.0
+motor>=3.6.0,<3.8.0
+beanie>=1.27.0
+certifi>=2024.0.0
+pyjwt>=2.9.0
+pwdlib[argon2]>=0.2.1
+python-multipart>=0.0.12
+webrtcvad-wheels>=2.0.14
+numpy>=1.26.4
+soundfile>=0.12.1
+misaki[en]>=0.9.4
+kokoro>=0.9.4
+faster-whisper>=1.0.0
+# Optional for Silero VAD engine:
+# torch
+# silero-vad
